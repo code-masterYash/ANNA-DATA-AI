@@ -1,0 +1,6 @@
+{
+  "name": "ANNA-DATA AI",
+  "description": "AI Digital Twin for Every Farm - predicting diseases, irrigation, pest attacks, weather risk, and farm health.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
